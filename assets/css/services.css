@@ -1,0 +1,855 @@
+/**
+ * Services Page Stylesheet
+ * Courier Management System
+ * Modern Glassmorphism Design with Blue Theme
+ * 100% Responsive - Mobile First Approach
+ */
+
+/* =============================================
+   COLOR THEME (from README)
+   ============================================= */
+:root {
+    --primary-blue: #007BFF;
+    --secondary-blue: #1E90FF;
+    --black-base: #0E0E0E;
+    --white-bg: #FFFFFF;
+    --gray-neutral: #B0B0B0;
+    --gray-border: #E0E0E0;
+    --success-green: #28a745;
+    --warning-yellow: #ffc107;
+    --danger-red: #dc3545;
+}
+
+/* =============================================
+   HERO SECTION
+   ============================================= */
+.services-hero {
+    position: relative;
+    background: linear-gradient(135deg, var(--black-base) 0%, #808a93 50%, var(--black-base) 100%);
+    padding: 100px 0 80px;
+    overflow: hidden;
+}
+
+/* linear-gradient(135deg, var(--black-base) 0%, #1a1a1a 50%, var(--black-base) 100%) */
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 30% 50%, rgba(0, 123, 255, 0.15), transparent 50%),
+                radial-gradient(circle at 70% 80%, rgba(30, 144, 255, 0.1), transparent 50%);
+    pointer-events: none;
+}
+
+.services-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: var(--white-bg);
+    margin-bottom: 20px;
+    text-shadow: 0 0 30px rgba(0, 123, 255, 0.5);
+}
+
+.hero-subtitle {
+    font-size: 1.25rem;
+    color: var(--gray-border);
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.stat-item i {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    margin-bottom: 8px;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--white-bg);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: var(--gray-neutral);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* =============================================
+   SERVICES SECTION
+   ============================================= */
+.services-section {
+    background: linear-gradient(to bottom, #f8f9fa 0%, var(--white-bg) 100%);
+    padding: 60px 0;
+}
+
+/* =============================================
+   SERVICE CARD
+   ============================================= */
+.service-card {
+    position: relative;
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 123, 255, 0.1);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary-blue), var(--secondary-blue));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 123, 255, 0.2);
+    border-color: var(--primary-blue);
+}
+
+.service-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* Popular Badge */
+.popular-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #ffd700, #ffed4e);
+    color: var(--black-base);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 4px 12px rgba(255, 215, 0, 0.4);
+    z-index: 10;
+}
+
+.popular-badge i {
+    color: #ff6b00;
+}
+
+/* =============================================
+   SERVICE HEADER
+   ============================================= */
+.service-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.service-icon {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(30, 144, 255, 0.05));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+}
+
+.service-icon i {
+    font-size: 2.5rem;
+    color: var(--primary-blue);
+    transition: all 0.4s ease;
+}
+
+.service-card:hover .service-icon {
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    transform: scale(1.1) rotate(10deg);
+}
+
+.service-card:hover .service-icon i {
+    color: var(--white-bg);
+    transform: scale(1.1);
+}
+
+.service-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--black-base);
+    margin-bottom: 12px;
+}
+
+.service-description {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* =============================================
+   SERVICE PRICING
+   ============================================= */
+.service-pricing {
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.05), rgba(30, 144, 255, 0.02));
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.price-row:last-child {
+    margin-bottom: 0;
+}
+
+.price-label {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.price-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+}
+
+.delivery-time {
+    text-align: center;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(0, 123, 255, 0.2);
+    font-size: 0.95rem;
+    color: var(--black-base);
+    font-weight: 600;
+}
+
+.delivery-time i {
+    color: var(--primary-blue);
+    margin-right: 8px;
+}
+
+/* =============================================
+   SERVICE FEATURES
+   ============================================= */
+.service-features {
+    margin-bottom: 25px;
+}
+
+.features-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--black-base);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.features-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.features-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    color: #555;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.features-list li:last-child {
+    border-bottom: none;
+}
+
+.features-list li:hover {
+    color: var(--primary-blue);
+    padding-left: 10px;
+}
+
+.features-list li i {
+    color: var(--success-green);
+    font-size: 1.1rem;
+    min-width: 20px;
+}
+
+/* =============================================
+   SERVICE STATISTICS
+   ============================================= */
+.service-stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-badge {
+    flex: 1;
+    min-width: 100px;
+    background: rgba(0, 123, 255, 0.08);
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--black-base);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.3s ease;
+}
+
+.stat-badge:hover {
+    background: rgba(0, 123, 255, 0.15);
+    transform: translateY(-3px);
+}
+
+.stat-badge i {
+    color: var(--primary-blue);
+    font-size: 1rem;
+}
+
+/* =============================================
+   SERVICE ACTION BUTTON
+   ============================================= */
+.service-action {
+    text-align: center;
+}
+
+.btn-book {
+    width: 100%;
+    padding: 14px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    border: none;
+    color: var(--white-bg);
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn-book:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.4);
+    background: linear-gradient(135deg, var(--secondary-blue), var(--primary-blue));
+}
+
+.btn-book i {
+    font-size: 1.1rem;
+}
+
+/* =============================================
+   WHY CHOOSE US SECTION
+   ============================================= */
+.why-choose-section {
+    background: linear-gradient(to bottom, var(--white-bg) 0%, #f8f9fa 100%);
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--black-base);
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.benefit-card {
+    padding: 30px 20px;
+    border-radius: 15px;
+    transition: all 0.4s ease;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 123, 255, 0.15);
+}
+
+.benefit-icon {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 20px;
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(30, 144, 255, 0.05));
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s ease;
+}
+
+.benefit-icon i {
+    font-size: 2rem;
+    color: var(--primary-blue);
+    transition: all 0.4s ease;
+}
+
+.benefit-card:hover .benefit-icon {
+    background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+    transform: scale(1.1) rotate(360deg);
+}
+
+.benefit-card:hover .benefit-icon i {
+    color: var(--white-bg);
+}
+
+.benefit-card h5 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--black-base);
+    margin-bottom: 12px;
+}
+
+.benefit-card p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+/* =============================================
+   CTA SECTION
+   ============================================= */
+.cta-section {
+    background: linear-gradient(135deg, #6b7076, #7fa5cb);
+    padding: 60px 0;
+}
+
+.cta-card {
+    padding: 50px 40px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.cta-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--white-bg);
+    margin-bottom: 20px;
+}
+
+.cta-text {
+    font-size: 1.15rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.cta-buttons .btn {
+    padding: 14px 35px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cta-buttons .btn-primary {
+    background: var(--white-bg);
+    color: var(--primary-blue);
+    border: 2px solid var(--white-bg);
+}
+
+.cta-buttons .btn-primary:hover {
+    background: transparent;
+    color: var(--white-bg);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cta-buttons .btn-outline-light {
+    background: transparent;
+    color: var(--white-bg);
+    border: 2px solid var(--white-bg);
+}
+
+.cta-buttons .btn-outline-light:hover {
+    background: var(--white-bg);
+    color: var(--primary-blue);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* =============================================
+   ANIMATIONS
+   ============================================= */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* =============================================
+   RESPONSIVE DESIGN
+   ============================================= */
+
+/* Extra Large Devices (1400px and up) */
+@media (min-width: 1400px) {
+    .container {
+        max-width: 1320px;
+    }
+}
+
+/* Large Devices (992px to 1199px) - Tablets Landscape */
+@media (max-width: 1199px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+    
+    .section-title {
+        font-size: 2.25rem;
+    }
+}
+
+/* Medium Devices (768px to 991px) - Tablets Portrait */
+@media (max-width: 991px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+    
+    .hero-stats {
+        gap: 30px;
+    }
+    
+    .stat-number {
+        font-size: 1.75rem;
+    }
+    
+    .service-card {
+        padding: 25px;
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .cta-title {
+        font-size: 2rem;
+    }
+}
+
+/* Small Devices (576px to 767px) - Mobile Landscape */
+@media (max-width: 767px) {
+    .services-hero {
+        padding: 80px 0 60px;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .hero-stats {
+        gap: 25px;
+    }
+    
+    .stat-item i {
+        font-size: 2rem;
+    }
+    
+    .stat-number {
+        font-size: 1.5rem;
+    }
+    
+    .stat-label {
+        font-size: 0.8rem;
+    }
+    
+    .service-card {
+        padding: 20px;
+    }
+    
+    .service-icon {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .service-icon i {
+        font-size: 2rem;
+    }
+    
+    .service-name {
+        font-size: 1.25rem;
+    }
+    
+    .service-stats {
+        flex-direction: column;
+    }
+    
+    .stat-badge {
+        min-width: 100%;
+    }
+    
+    .section-title {
+        font-size: 1.75rem;
+    }
+    
+    .section-subtitle {
+        font-size: 1rem;
+    }
+    
+    .benefit-card {
+        padding: 25px 15px;
+    }
+    
+    .benefit-icon {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .benefit-icon i {
+        font-size: 1.75rem;
+    }
+    
+    .cta-card {
+        padding: 40px 25px;
+    }
+    
+    .cta-title {
+        font-size: 1.75rem;
+    }
+    
+    .cta-text {
+        font-size: 1rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+    }
+    
+    .cta-buttons .btn {
+        width: 100%;
+    }
+}
+
+/* Extra Small Devices (less than 576px) - Mobile Portrait */
+@media (max-width: 575px) {
+    .services-hero {
+        padding: 60px 0 40px;
+    }
+    
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .hero-stats {
+        gap: 20px;
+    }
+    
+    .stat-item {
+        flex: 1 1 30%;
+    }
+    
+    .stat-item i {
+        font-size: 1.5rem;
+        margin-bottom: 5px;
+    }
+    
+    .stat-number {
+        font-size: 1.25rem;
+    }
+    
+    .stat-label {
+        font-size: 0.7rem;
+    }
+    
+    .popular-badge {
+        font-size: 0.75rem;
+        padding: 6px 12px;
+        top: 15px;
+        right: 15px;
+    }
+    
+    .service-card {
+        padding: 18px;
+    }
+    
+    .service-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .service-icon i {
+        font-size: 1.75rem;
+    }
+    
+    .service-name {
+        font-size: 1.15rem;
+    }
+    
+    .service-description {
+        font-size: 0.9rem;
+    }
+    
+    .price-value {
+        font-size: 1.1rem;
+    }
+    
+    .features-list li {
+        font-size: 0.85rem;
+        padding: 8px 0;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .section-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .benefit-icon {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .benefit-icon i {
+        font-size: 1.5rem;
+    }
+    
+    .benefit-card h5 {
+        font-size: 1.1rem;
+    }
+    
+    .benefit-card p {
+        font-size: 0.9rem;
+    }
+    
+    .cta-card {
+        padding: 30px 20px;
+    }
+    
+    .cta-title {
+        font-size: 1.5rem;
+    }
+    
+    .cta-text {
+        font-size: 0.95rem;
+    }
+    
+    .cta-buttons .btn {
+        font-size: 1rem;
+        padding: 12px 25px;
+    }
+}
+
+/* Ultra Small Devices (less than 400px) */
+@media (max-width: 399px) {
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .stat-item {
+        flex: 1 1 45%;
+    }
+    
+    .service-pricing {
+        padding: 15px;
+    }
+    
+    .price-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .cta-title {
+        font-size: 1.35rem;
+    }
+}
+
+/* =============================================
+   PRINT STYLES
+   ============================================= */
+@media print {
+    .services-hero,
+    .why-choose-section,
+    .cta-section {
+        display: none;
+    }
+    
+    .service-card {
+        page-break-inside: avoid;
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}

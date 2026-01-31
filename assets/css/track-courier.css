@@ -1,0 +1,700 @@
+/**
+ * Track Courier CSS
+ * Professional glassmorphism design for customer tracking
+ * Color Theme: Primary Blue (#007BFF), Black (#0E0E0E), White (#FFFFFF), Gray (#B0B0B0)
+ */
+
+/* ========================================
+   TRACK WRAPPER
+   ======================================== */
+
+.track-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2rem 0 4rem 0;
+    position: relative;
+}
+
+.track-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(135deg, #0E0E0E 0%, #1a1a1a 100%);
+    z-index: 0;
+}
+
+.track-wrapper .container-fluid {
+    position: relative;
+    z-index: 1;
+    max-width: 1400px;
+    padding: 0 2rem;
+}
+
+/* ========================================
+   PAGE HEADER
+   ======================================== */
+
+.page-header {
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+}
+
+.page-title {
+    color: #FFFFFF;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.page-title i {
+    color: #007BFF;
+    font-size: 2.5rem;
+}
+
+.page-subtitle {
+    color: #E0E0E0;
+    font-size: 1rem;
+    margin: 0;
+}
+
+/* ========================================
+   SEARCH CARD
+   ======================================== */
+
+.search-card {
+    animation: fadeInLeft 0.6s ease forwards;
+}
+
+.card-header-custom {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 15px 15px 0 0;
+}
+
+.card-title-custom {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.card-title-custom i {
+    color: #007BFF;
+}
+
+.card-body-custom {
+    padding: 1.5rem;
+}
+
+/* ========================================
+   RECENT BOOKINGS CARD
+   ======================================== */
+
+.recent-bookings-card {
+    animation: fadeInLeft 0.6s ease forwards;
+    animation-delay: 0.2s;
+    opacity: 0;
+}
+
+.booking-list {
+    max-height: 500px;
+    overflow-y: auto;
+}
+
+.booking-list::-webkit-scrollbar {
+    width: 6px;
+}
+
+.booking-list::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+}
+
+.booking-list::-webkit-scrollbar-thumb {
+    background: rgba(0, 123, 255, 0.3);
+    border-radius: 10px;
+}
+
+.booking-list::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 123, 255, 0.5);
+}
+
+.booking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    background: rgba(255, 255, 255, 0.5);
+    border: 2px solid rgba(0, 123, 255, 0.1);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.booking-item:hover {
+    background: rgba(255, 255, 255, 0.9);
+    border-color: rgba(0, 123, 255, 0.3);
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.15);
+}
+
+.booking-item.active {
+    background: rgba(0, 123, 255, 0.1);
+    border-color: #007BFF;
+    border-width: 2px;
+}
+
+.booking-info {
+    flex: 1;
+}
+
+.booking-tracking {
+    font-size: 0.9rem;
+    color: #0E0E0E;
+    margin-bottom: 0.4rem;
+}
+
+.booking-route {
+    color: #6c757d;
+    font-size: 0.85rem;
+    margin-bottom: 0.3rem;
+}
+
+.booking-meta {
+    font-size: 0.8rem;
+    color: #999;
+}
+
+.booking-date i {
+    font-size: 0.75rem;
+}
+
+.booking-status {
+    margin-left: 1rem;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    animation: pulse-dot 2s infinite;
+}
+
+@keyframes pulse-dot {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    50% {
+        transform: scale(1.2);
+        opacity: 0.8;
+    }
+}
+
+/* ========================================
+   STATUS BANNER
+   ======================================== */
+
+.status-banner {
+    animation: fadeInRight 0.6s ease forwards;
+    overflow: visible;
+}
+
+.status-content {
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    border-radius: 15px;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.status-icon-large {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: #FFFFFF;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    flex-shrink: 0;
+}
+
+.status-details {
+    flex: 1;
+    min-width: 250px;
+}
+
+.status-details h2 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0 0 0.5rem 0;
+}
+
+.tracking-number-display {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.status-actions {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+/* ========================================
+   SHIPMENT DETAILS
+   ======================================== */
+
+.detail-box {
+    padding: 1rem;
+    background: rgba(0, 123, 255, 0.05);
+    border-radius: 10px;
+    border-left: 3px solid #007BFF;
+}
+
+.detail-box label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #6c757d;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.city-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0.5rem 0;
+}
+
+.address-text {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0;
+    line-height: 1.5;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: 10px;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    width: 40px;
+    text-align: center;
+}
+
+.info-item small {
+    display: block;
+    color: #6c757d;
+    font-size: 0.8rem;
+    margin-bottom: 0.2rem;
+}
+
+.info-item strong {
+    display: block;
+    color: #0E0E0E;
+    font-size: 1rem;
+}
+
+/* ========================================
+   TRACKING TIMELINE
+   ======================================== */
+
+.timeline {
+    position: relative;
+    padding: 1rem 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(180deg, #007BFF 0%, rgba(0, 123, 255, 0.2) 100%);
+}
+
+.timeline-item {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    position: relative;
+    opacity: 0;
+    animation: fadeInUp 0.5s ease forwards;
+}
+
+.timeline-item:nth-child(1) { animation-delay: 0.1s; }
+.timeline-item:nth-child(2) { animation-delay: 0.2s; }
+.timeline-item:nth-child(3) { animation-delay: 0.3s; }
+.timeline-item:nth-child(4) { animation-delay: 0.4s; }
+.timeline-item:nth-child(5) { animation-delay: 0.5s; }
+
+.timeline-marker {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    border: 3px solid #007BFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 2;
+    font-size: 1rem;
+    color: #007BFF;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.2);
+}
+
+.timeline-item.active .timeline-marker {
+    background: linear-gradient(135deg, #007BFF 0%, #0056b3 100%);
+    color: #FFFFFF;
+    animation: pulse-marker 2s infinite;
+}
+
+@keyframes pulse-marker {
+    0%, 100% {
+        box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+    }
+    50% {
+        box-shadow: 0 4px 20px rgba(0, 123, 255, 0.5);
+    }
+}
+
+.timeline-content {
+    flex: 1;
+    padding: 1rem 1.5rem;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 12px;
+    border: 1px solid rgba(0, 123, 255, 0.1);
+}
+
+.timeline-item.active .timeline-content {
+    background: rgba(255, 255, 255, 0.95);
+    border-color: rgba(0, 123, 255, 0.3);
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.1);
+}
+
+.timeline-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.timeline-header h5 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0;
+}
+
+.timeline-date {
+    font-size: 0.875rem;
+    color: #6c757d;
+}
+
+.timeline-location {
+    font-size: 0.9rem;
+    color: #007BFF;
+    margin: 0.5rem 0;
+    font-weight: 500;
+}
+
+.timeline-remarks {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0.5rem 0;
+    line-height: 1.6;
+}
+
+/* ========================================
+   EMPTY STATES
+   ======================================== */
+
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+    color: #6c757d;
+}
+
+.empty-state i {
+    color: #B0B0B0;
+    opacity: 0.5;
+}
+
+.empty-state h4 {
+    color: #0E0E0E;
+    font-weight: 600;
+    margin-top: 1rem;
+    font-size: 1.5rem;
+}
+
+.empty-state p {
+    color: #6c757d;
+    font-size: 1rem;
+    margin: 0.75rem 0;
+}
+
+.empty-state-small {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: #6c757d;
+}
+
+.empty-state-small i {
+    color: #B0B0B0;
+    opacity: 0.5;
+}
+
+.empty-state-small p {
+    margin: 0.75rem 0;
+    font-size: 0.95rem;
+}
+
+/* ========================================
+   COPY TOAST
+   ======================================== */
+
+.copy-toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+    color: #FFFFFF;
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(40, 167, 69, 0.4);
+    z-index: 9999;
+    animation: slideIn 0.3s ease, slideOut 0.3s ease 1.7s;
+    font-weight: 600;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+}
+
+/* ========================================
+   ANIMATIONS
+   ======================================== */
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ========================================
+   PRINT STYLES
+   ======================================== */
+
+@media print {
+    .track-wrapper::before,
+    .page-header,
+    .search-card,
+    .recent-bookings-card,
+    .status-actions,
+    .navbar,
+    .footer {
+        display: none !important;
+    }
+    
+    .track-wrapper {
+        background: white;
+    }
+    
+    .glass-card {
+        box-shadow: none;
+        border: 1px solid #dee2e6;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 1200px) {
+    .track-wrapper .container-fluid {
+        max-width: 100%;
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 991px) {
+    .page-title {
+        font-size: 1.75rem;
+    }
+    
+    .page-title i {
+        font-size: 2rem;
+    }
+    
+    .status-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .status-details {
+        min-width: 100%;
+    }
+    
+    .tracking-number-display {
+        justify-content: center;
+    }
+    
+    .status-actions {
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .track-wrapper {
+        padding: 1rem 0 3rem 0;
+    }
+    
+    .track-wrapper::before {
+        height: 180px;
+    }
+    
+    .page-header {
+        padding: 1rem 0;
+        margin-bottom: 1.5rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .status-icon-large {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+    
+    .status-details h2 {
+        font-size: 1.4rem;
+    }
+    
+    .tracking-number-display {
+        font-size: 0.95rem;
+    }
+    
+    .booking-item {
+        padding: 0.75rem;
+    }
+    
+    .timeline-marker {
+        width: 35px;
+        height: 35px;
+        font-size: 0.9rem;
+    }
+    
+    .timeline::before {
+        left: 17px;
+    }
+}
+
+@media (max-width: 576px) {
+    .track-wrapper .container-fluid {
+        padding: 0 1rem;
+    }
+    
+    .card-header-custom,
+    .card-body-custom {
+        padding: 1rem;
+    }
+    
+    .status-content {
+        padding: 1.5rem 1rem;
+    }
+    
+    .timeline-content {
+        padding: 0.75rem 1rem;
+    }
+    
+    .timeline-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .copy-toast {
+        bottom: 20px;
+        right: 20px;
+        padding: 0.75rem 1.25rem;
+        font-size: 0.9rem;
+    }
+}

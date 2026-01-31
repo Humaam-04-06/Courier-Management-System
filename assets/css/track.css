@@ -1,0 +1,526 @@
+/**
+ * Track Page Styles
+ * Public tracking page with glassmorphism theme
+ * Colors: Blue #007BFF, Black #0E0E0E, White #FFFFFF
+ */
+
+/* Container */
+.track-page-container {
+    min-height: 100vh;
+    padding-bottom: 4rem;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* Hero Section */
+.track-hero {
+    background: linear-gradient(135deg, #0E0E0E 0%, #2c2c2c 100%);
+    color: #FFFFFF;
+    padding: 4rem 0 3rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.track-hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(0, 123, 255, 0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-20px) rotate(5deg); }
+}
+
+.hero-title {
+    color: var(--primary-blue-light);
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.hero-title i {
+    color: #007BFF;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    color: #B0B0B0;
+    margin: 0;
+}
+
+/* Tracking Form Section */
+.tracking-form-section {
+    margin-top: -50px;
+    margin-bottom: 3rem;
+    position: relative;
+    z-index: 10;
+}
+
+.tracking-form {
+    padding: 2rem;
+}
+
+.tracking-form .form-group {
+    margin-bottom: 0;
+}
+
+.tracking-form label {
+    font-weight: 600;
+    color: #0E0E0E;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.tracking-form label i {
+    color: #007BFF;
+}
+
+.input-with-button {
+    display: flex;
+    gap: 1rem;
+}
+
+.input-with-button .glass-input {
+    flex: 1;
+    font-size: 1.1rem;
+    padding: 1rem 1.5rem;
+}
+
+.input-with-button .btn {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    white-space: nowrap;
+}
+
+/* Glass Card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-top: 3em;
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    box-shadow: 0 12px 40px rgba(0, 123, 255, 0.15);
+}
+
+.card-header {
+    background: linear-gradient(135deg, #0E0E0E 0%, #2c2c2c 100%);
+    color: #FFFFFF;
+    padding: 1.25rem 1.5rem;
+    border-bottom: 2px solid #007BFF;
+}
+
+.card-header h3 {
+    color: #fff;
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.card-header h3 i {
+    color: #007BFF;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+/* Alert */
+.alert {
+    border-radius: 10px;
+    border: none;
+    padding: 1rem 1.5rem;
+    margin-top: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.alert-danger {
+    background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+    color: #721c24;
+}
+
+/* Tracking Results */
+.tracking-results {
+    margin-bottom: 3rem;
+}
+
+/* Status Banner */
+.status-banner {
+    margin-bottom: 2rem;
+    border: 2px solid #007BFF;
+}
+
+.status-content {
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    border-radius: 13px;
+}
+
+.status-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    color: #FFFFFF;
+    flex-shrink: 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.status-text h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0 0 0.5rem 0;
+}
+
+.tracking-num {
+    font-family: 'Courier New', monospace;
+    color: #007BFF;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Route Visualization */
+.route-visualization {
+    padding: 1rem;
+}
+
+.route-point {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+}
+
+.point-icon {
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #007BFF, #1E90FF);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+.point-info h4 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #6c757d;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0 0 0.5rem 0;
+}
+
+.city-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0 0 0.5rem 0;
+}
+
+.address {
+    color: #6c757d;
+    margin: 0;
+}
+
+.route-line {
+    text-align: center;
+    padding: 1.5rem 0;
+    color: #007BFF;
+    font-size: 2rem;
+    animation: moveDown 2s infinite;
+}
+
+@keyframes moveDown {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+}
+
+/* Timeline */
+.timeline {
+    position: relative;
+    padding: 1rem 0;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(180deg, #007BFF 0%, rgba(0, 123, 255, 0.3) 100%);
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 70px;
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: slideIn 0.5s ease forwards;
+}
+
+.timeline-item:nth-child(1) { animation-delay: 0.1s; }
+.timeline-item:nth-child(2) { animation-delay: 0.2s; }
+.timeline-item:nth-child(3) { animation-delay: 0.3s; }
+.timeline-item:nth-child(4) { animation-delay: 0.4s; }
+.timeline-item:nth-child(5) { animation-delay: 0.5s; }
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 45px;
+    height: 45px;
+    background: #FFFFFF;
+    border: 4px solid #007BFF;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #007BFF;
+    font-size: 1.1rem;
+    z-index: 1;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.2);
+}
+
+.timeline-item.active .timeline-marker {
+    background: #007BFF;
+    color: #FFFFFF;
+    box-shadow: 0 0 0 6px rgba(0, 123, 255, 0.2);
+    animation: pulseMarker 2s infinite;
+}
+
+@keyframes pulseMarker {
+    0%, 100% {
+        box-shadow: 0 0 0 6px rgba(0, 123, 255, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 0 12px rgba(0, 123, 255, 0.1);
+    }
+}
+
+.timeline-content {
+    background: rgba(255, 255, 255, 0.6);
+    padding: 1.25rem 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #007BFF;
+    transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateX(5px);
+}
+
+.timeline-item.active .timeline-content {
+    background: rgba(0, 123, 255, 0.1);
+    border-left-color: #007BFF;
+}
+
+.timeline-content h5 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0 0 0.75rem 0;
+}
+
+.timeline-content .time {
+    color: #6c757d;
+    font-size: 0.95rem;
+    margin: 0 0 0.5rem 0;
+}
+
+.timeline-content .location {
+    color: #007BFF;
+    font-size: 0.95rem;
+    margin: 0.5rem 0;
+    font-weight: 600;
+}
+
+.timeline-content .remarks {
+    color: #0E0E0E;
+    font-size: 0.95rem;
+    margin: 0.5rem 0 0 0;
+    font-style: italic;
+}
+
+/* Detail Item */
+.detail-item {
+    display: flex;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-item i {
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 123, 255, 0.1);
+    border-radius: 50%;
+    color: #007BFF;
+    flex-shrink: 0;
+    font-size: 1rem;
+}
+
+.detail-item label {
+    font-weight: 600;
+    color: #6c757d;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+    display: block;
+}
+
+.detail-item p {
+    margin: 0.25rem 0 0 0;
+    color: #0E0E0E;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, #007BFF 0%, #1E90FF 100%);
+    border: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0056b3 0%, #1873cc 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 123, 255, 0.3);
+}
+
+.btn-secondary {
+    background: #6c757d;
+    border: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: #5a6268;
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+    
+    .input-with-button {
+        flex-direction: column;
+    }
+    
+    .input-with-button .btn {
+        width: 100%;
+    }
+    
+    .status-content {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+    
+    .status-text h2 {
+        font-size: 1.5rem;
+    }
+    
+    .tracking-num {
+        font-size: 1rem;
+    }
+    
+    .timeline::before {
+        left: 17px;
+    }
+    
+    .timeline-item {
+        padding-left: 60px;
+    }
+    
+    .timeline-marker {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+}

@@ -1,0 +1,725 @@
+/**
+ * Book Courier CSS
+ * Professional glassmorphism design with auto-calculation
+ * Color Theme: Primary Blue (#007BFF), Black (#0E0E0E), White (#FFFFFF), Gray (#B0B0B0)
+ */
+
+/* ========================================
+   BOOK WRAPPER
+   ======================================== */
+
+.book-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 2rem 0 4rem 0;
+    position: relative;
+}
+
+.book-wrapper::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, #0E0E0E 0%, #1a1a1a 100%);
+    z-index: 0;
+}
+
+.book-wrapper .container {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+}
+
+/* ========================================
+   PAGE HEADER
+   ======================================== */
+
+.page-header {
+    padding: 2rem 0;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.page-title {
+    color: #FFFFFF;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-title i {
+    color: #007BFF;
+    font-size: 3rem;
+}
+
+.page-subtitle {
+    color: #E0E0E0;
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* ========================================
+   GLASS CARD
+   ======================================== */
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    animation: fadeInUp 0.6s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card-header-section {
+    padding: 1.5rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0, 123, 255, 0.05);
+}
+
+.section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.section-title i {
+    color: #007BFF;
+}
+
+.card-body-section {
+    padding: 1.5rem;
+}
+
+/* ========================================
+   FORM STYLING
+   ======================================== */
+
+.form-label {
+    font-weight: 600;
+    color: #0E0E0E;
+    font-size: 0.95rem;
+    margin-bottom: 0.5rem;
+}
+
+.glass-input {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(0, 123, 255, 0.2);
+    border-radius: 8px;
+    padding: 0.65rem 1rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.glass-input:focus {
+    background: rgba(255, 255, 255, 1);
+    border-color: #007BFF;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+    outline: none;
+}
+
+.glass-input:disabled,
+.glass-input[readonly] {
+    background: rgba(176, 176, 176, 0.1);
+    cursor: not-allowed;
+    color: #6c757d;
+}
+
+.glass-checkbox {
+    padding: 1rem;
+    background: rgba(0, 123, 255, 0.05);
+    border-radius: 10px;
+    border: 1px solid rgba(0, 123, 255, 0.2);
+}
+
+.glass-checkbox .form-check-input {
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 2px solid #007BFF;
+    cursor: pointer;
+}
+
+.glass-checkbox .form-check-input:checked {
+    background-color: #007BFF;
+    border-color: #007BFF;
+}
+
+.glass-checkbox .form-check-label {
+    font-weight: 600;
+    color: #0E0E0E;
+    cursor: pointer;
+}
+
+.glass-checkbox small {
+    font-weight: normal;
+    font-size: 0.85rem;
+}
+
+/* ========================================
+   SERVICE OPTIONS
+   ======================================== */
+
+.service-option {
+    margin-bottom: 1rem;
+}
+
+.service-label {
+    display: block;
+    padding: 1.25rem;
+    background: rgba(255, 255, 255, 0.8);
+    border: 2px solid rgba(0, 123, 255, 0.2);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.service-label:hover {
+    background: rgba(255, 255, 255, 1);
+    border-color: #007BFF;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.2);
+}
+
+.btn-check:checked + .service-label {
+    background: linear-gradient(135deg, #007BFF 0%, #0056b3 100%);
+    border-color: #007BFF;
+    color: #FFFFFF;
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.4);
+}
+
+.btn-check:checked + .service-label .service-desc,
+.btn-check:checked + .service-label .service-info {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.service-header {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.service-header i {
+    font-size: 1.5rem;
+    color: #007BFF;
+}
+
+.btn-check:checked + .service-label .service-header i {
+    color: #FFFFFF;
+}
+
+.service-header strong {
+    font-size: 1.1rem;
+}
+
+.service-desc {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin: 0.5rem 0;
+    line-height: 1.5;
+}
+
+.service-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    color: #6c757d;
+    margin-top: 0.75rem;
+    font-weight: 600;
+}
+
+/* ========================================
+   PRICE SUMMARY
+   ======================================== */
+
+.price-summary-card {
+    /* position: sticky; */
+    top: 20px;
+    margin: 1em;
+}
+
+.price-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.75rem 0;
+    font-size: 0.95rem;
+}
+
+.price-row span {
+    color: #6c757d;
+}
+
+.price-row strong {
+    color: #0E0E0E;
+    font-size: 1rem;
+}
+
+.price-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(0, 123, 255, 0.3), transparent);
+    margin: 1rem 0;
+}
+
+.price-total {
+    background: linear-gradient(135deg, #007BFF 0%, #0056b3 100%);
+    color: #FFFFFF !important;
+    border-radius: 10px;
+    padding: 1rem !important;
+    margin-top: 0.5rem;
+}
+
+.price-total span,
+.price-total strong {
+    color: #FFFFFF !important;
+    font-size: 1.1rem;
+}
+
+.price-total strong {
+    font-size: 1.5rem;
+}
+
+.estimate-delivery {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: rgba(40, 167, 69, 0.1);
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #28a745;
+    font-weight: 600;
+}
+
+.estimate-delivery i {
+    color: #28a745;
+}
+
+/* ========================================
+   SUBMIT BUTTON
+   ======================================== */
+
+.submit-btn {
+    background: linear-gradient(135deg, #007BFF 0%, #0056b3 100%);
+    border: none;
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3);
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+.submit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(0, 123, 255, 0.4);
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3);
+    }
+    50% {
+        box-shadow: 0 8px 30px rgba(0, 123, 255, 0.5);
+    }
+    100% {
+        box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3);
+    }
+}
+
+/* ========================================
+   SUCCESS CARD
+   ======================================== */
+
+.success-card {
+    text-align: center;
+    padding: 3rem 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.success-icon {
+    font-size: 5rem;
+    color: #28a745;
+    margin-bottom: 1.5rem;
+    animation: bounceIn 0.6s ease;
+}
+
+@keyframes bounceIn {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.success-card h3 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 1rem;
+}
+
+.success-card p {
+    font-size: 1.1rem;
+    color: #6c757d;
+    margin-bottom: 2rem;
+}
+
+.tracking-display {
+    margin: 2rem 0;
+}
+
+.tracking-display label {
+    font-size: 0.9rem;
+    color: #6c757d;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    display: block;
+}
+
+.tracking-number-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 1rem 2rem;
+    background: linear-gradient(135deg, #007BFF 0%, #0056b3 100%);
+    color: #FFFFFF;
+    border-radius: 50px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.3);
+}
+
+.tracking-number-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 35px rgba(0, 123, 255, 0.5);
+}
+
+.success-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.success-actions .btn {
+    min-width: 180px;
+}
+
+/* ========================================
+   COPY TOAST
+   ======================================== */
+
+.copy-toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: linear-gradient(135deg, #28a745 0%, #218838 100%);
+    color: #FFFFFF;
+    padding: 1rem 1.5rem;
+    border-radius: 50px;
+    box-shadow: 0 8px 25px rgba(40, 167, 69, 0.4);
+    z-index: 9999;
+    animation: slideIn 0.3s ease, slideOut 0.3s ease 1.7s;
+    font-weight: 600;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(400px);
+        opacity: 0;
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 991px) {
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .page-title i {
+        font-size: 2.5rem;
+    }
+    
+    .price-summary-card {
+        position: relative;
+        top: 0;
+    }
+    
+    .submit-btn {
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .book-wrapper {
+        padding: 1rem 0 3rem 0;
+    }
+    
+    .book-wrapper::before {
+        height: 150px;
+    }
+    
+    .page-header {
+        padding: 1rem 0;
+        margin-bottom: 1.5rem;
+    }
+    
+    .page-title {
+        font-size: 1.75rem;
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .page-title i {
+        font-size: 2.5rem;
+    }
+    
+    .page-subtitle {
+        font-size: 1rem;
+    }
+    
+    .card-header-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    
+    .section-title {
+        font-size: 1.1rem;
+    }
+    
+    .card-body-section {
+        padding: 1rem;
+    }
+    
+    .service-label {
+        padding: 1rem;
+    }
+    
+    .service-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+    
+    .service-info {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .success-card {
+        padding: 2rem 1rem;
+    }
+    
+    .success-icon {
+        font-size: 4rem;
+    }
+    
+    .success-card h3 {
+        font-size: 1.5rem;
+    }
+    
+    .tracking-number-box {
+        font-size: 1.2rem;
+        padding: 0.75rem 1.5rem;
+    }
+    
+    .success-actions {
+        flex-direction: column;
+    }
+    
+    .success-actions .btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .book-wrapper .container {
+        padding: 0 1rem;
+    }
+    
+    .page-title {
+        font-size: 1.5rem;
+    }
+    
+    .page-title i {
+        font-size: 2rem;
+    }
+    
+    .card-header-section {
+        padding: 1rem;
+    }
+    
+    .section-title {
+        font-size: 1rem;
+    }
+    
+    .card-body-section {
+        padding: 0.75rem;
+    }
+    
+    .form-label {
+        font-size: 0.875rem;
+    }
+    
+    .glass-input {
+        font-size: 0.875rem;
+        padding: 0.5rem 0.75rem;
+    }
+    
+    .service-label {
+        padding: 0.75rem;
+    }
+    
+    .service-header strong {
+        font-size: 1rem;
+    }
+    
+    .service-desc {
+        font-size: 0.85rem;
+    }
+    
+    .price-row {
+        font-size: 0.875rem;
+    }
+    
+    .price-total span,
+    .price-total strong {
+        font-size: 1rem !important;
+    }
+    
+    .price-total strong {
+        font-size: 1.25rem !important;
+    }
+    
+    .submit-btn {
+        font-size: 1rem;
+        padding: 0.75rem;
+    }
+    
+    .tracking-number-box {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+    
+    .copy-toast {
+        bottom: 20px;
+        right: 20px;
+        padding: 0.75rem 1.25rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* ========================================
+   LOADING STATE
+   ======================================== */
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    animation: none;
+}
+
+.submit-btn.loading {
+    position: relative;
+}
+
+.submit-btn.loading::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top-color: #FFFFFF;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@keyframes spin {
+    to {
+        transform: translateY(-50%) rotate(360deg);
+    }
+}
+
+/* ========================================
+   VALIDATION STYLES
+   ======================================== */
+
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+    border-color: #dc3545;
+    background-image: none;
+}
+
+.was-validated .form-control:valid,
+.form-control.is-valid {
+    border-color: #28a745;
+    background-image: none;
+}
+
+.invalid-feedback {
+    color: #dc3545;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
+
+.valid-feedback {
+    color: #28a745;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}

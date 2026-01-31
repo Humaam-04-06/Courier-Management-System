@@ -1,0 +1,761 @@
+/**
+ * Agent Profile Page Styles
+ * Glassmorphism Design with Blue (#007BFF) theme
+ */
+
+/* ==========================================
+   MAIN CONTAINER
+   ========================================== */
+.profile-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0E0E0E 0%, #1a1a1a 100%);
+    padding: 100px 0 50px;
+}
+
+/* ==========================================
+   PROFILE HEADER
+   ========================================== */
+.profile-header {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 32px rgba(0, 123, 255, 0.1);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.avatar-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #007BFF 0%, #1E90FF 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #FFFFFF;
+    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.4);
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.profile-avatar:hover {
+    transform: scale(1.05) rotate(5deg);
+    box-shadow: 0 15px 40px rgba(0, 123, 255, 0.6);
+}
+
+.avatar-info h2 {
+    color: #FFFFFF;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.avatar-info p {
+    color: #B0B0B0;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.avatar-info p i {
+    color: #007BFF;
+    margin-right: 8px;
+}
+
+.badge-agent {
+    background: linear-gradient(135deg, #007BFF 0%, #1E90FF 100%);
+    color: #FFFFFF;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.header-actions .btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+}
+
+.header-actions .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #007BFF;
+    color: #007BFF;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(0, 123, 255, 0.3);
+}
+
+/* ==========================================
+   ALERT MESSAGES
+   ========================================== */
+.alert {
+    border-radius: 15px;
+    border: none;
+    padding: 18px 25px;
+    margin-bottom: 25px;
+    font-size: 1rem;
+    backdrop-filter: blur(10px);
+    animation: slideDown 0.4s ease;
+}
+
+.alert-success {
+    background: rgba(40, 167, 69, 0.15);
+    border-left: 4px solid #28a745;
+    color: #FFFFFF;
+}
+
+.alert-danger {
+    background: rgba(220, 53, 69, 0.15);
+    border-left: 4px solid #dc3545;
+    color: #FFFFFF;
+}
+
+.alert i {
+    margin-right: 10px;
+    font-size: 1.2rem;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   PROFILE CARD
+   ========================================== */
+.profile-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+    animation: fadeInUp 0.6s ease;
+}
+
+.profile-card:hover {
+    border-color: rgba(0, 123, 255, 0.3);
+    box-shadow: 0 12px 40px rgba(0, 123, 255, 0.2);
+    transform: translateY(-5px);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile-card .card-header {
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.2) 0%, rgba(30, 144, 255, 0.1) 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 25px 30px;
+}
+
+.profile-card .card-header h4 {
+    color: #FFFFFF;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-card .card-header h4 i {
+    color: #007BFF;
+    font-size: 1.3rem;
+}
+
+.profile-card .card-header p {
+    color: #B0B0B0;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.profile-card .card-body {
+    padding: 30px;
+}
+
+/* ==========================================
+   FORM SECTIONS
+   ========================================== */
+.form-section {
+    margin-bottom: 30px;
+}
+
+.form-section h5 {
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(0, 123, 255, 0.3);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-section h5 i {
+    color: #007BFF;
+}
+
+/* ==========================================
+   FORM CONTROLS
+   ========================================== */
+.form-label {
+    color: #E0E0E0;
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.form-label .text-danger {
+    color: #ff4d4d;
+    margin-left: 3px;
+}
+
+.form-control,
+.form-select {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #FFFFFF;
+    padding: 12px 18px;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #007BFF;
+    color: #FFFFFF;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: #808080;
+}
+
+.form-select option {
+    background: #1a1a1a;
+    color: #FFFFFF;
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 80px;
+}
+
+.form-text {
+    color: #B0B0B0;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    display: block;
+}
+
+/* ==========================================
+   PASSWORD INPUT WITH TOGGLE
+   ========================================== */
+.password-input {
+    position: relative;
+}
+
+.password-input .form-control {
+    padding-right: 50px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #B0B0B0;
+    cursor: pointer;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    padding: 5px;
+}
+
+.toggle-password:hover {
+    color: #007BFF;
+}
+
+.toggle-password.active i:before {
+    content: "\f070"; /* fa-eye-slash */
+}
+
+/* ==========================================
+   PASSWORD STRENGTH METER
+   ========================================== */
+.password-strength {
+    margin-top: 10px;
+}
+
+.strength-bar {
+    height: 5px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+}
+
+.strength-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background: #B0B0B0;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.password-strength.weak .strength-bar::after {
+    width: 33%;
+    background: #dc3545;
+}
+
+.password-strength.medium .strength-bar::after {
+    width: 66%;
+    background: #ffc107;
+}
+
+.password-strength.strong .strength-bar::after {
+    width: 100%;
+    background: #28a745;
+}
+
+.strength-text {
+    font-size: 0.85rem;
+    margin-top: 5px;
+    display: block;
+    color: #B0B0B0;
+}
+
+.password-strength.weak .strength-text {
+    color: #dc3545;
+}
+
+.password-strength.medium .strength-text {
+    color: #ffc107;
+}
+
+.password-strength.strong .strength-text {
+    color: #28a745;
+}
+
+/* ==========================================
+   PASSWORD REQUIREMENTS
+   ========================================== */
+.password-requirements {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.password-requirements p {
+    color: #E0E0E0;
+    font-weight: 500;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.password-requirements ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.password-requirements li {
+    color: #B0B0B0;
+    font-size: 0.85rem;
+    padding: 5px 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.password-requirements li i {
+    font-size: 0.5rem;
+    color: #808080;
+}
+
+.password-requirements li.valid {
+    color: #28a745;
+}
+
+.password-requirements li.valid i {
+    color: #28a745;
+}
+
+.password-requirements li.valid i:before {
+    content: "\f058"; /* fa-check-circle */
+    font-size: 0.85rem;
+}
+
+/* ==========================================
+   FORM ACTIONS
+   ========================================== */
+.form-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 14px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #007BFF 0%, #1E90FF 100%);
+    color: #FFFFFF;
+    box-shadow: 0 5px 20px rgba(0, 123, 255, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0, 123, 255, 0.5);
+}
+
+.btn-primary:active {
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.w-100 {
+    width: 100%;
+    justify-content: center;
+}
+
+/* ==========================================
+   PERFORMANCE STATISTICS
+   ========================================== */
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stat-item:last-child {
+    border-bottom: none;
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    color: #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+.stat-icon.total {
+    background: linear-gradient(135deg, #007BFF 0%, #1E90FF 100%);
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.stat-icon.completed {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.3);
+}
+
+.stat-icon.active {
+    background: linear-gradient(135deg, #ffc107 0%, #ffb300 100%);
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+}
+
+.stat-icon.rate {
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+}
+
+.stat-item:hover .stat-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.stat-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-label {
+    color: #B0B0B0;
+    font-size: 0.85rem;
+    margin-bottom: 3px;
+}
+
+.stat-value {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* ==========================================
+   ACCOUNT INFO CARD
+   ========================================== */
+.info-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.info-item:last-child {
+    border-bottom: none;
+}
+
+.info-label {
+    color: #B0B0B0;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-label i {
+    color: #007BFF;
+    font-size: 1rem;
+}
+
+.info-value {
+    color: #FFFFFF;
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.badge-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+    color: #FFFFFF;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+@media (max-width: 991px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .avatar-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-actions {
+        width: 100%;
+    }
+
+    .header-actions .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .profile-card .card-header {
+        padding: 20px;
+    }
+
+    .profile-card .card-body {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .profile-container {
+        padding: 80px 0 30px;
+    }
+
+    .profile-header {
+        padding: 20px;
+    }
+
+    .profile-avatar {
+        width: 80px;
+        height: 80px;
+        font-size: 2rem;
+    }
+
+    .avatar-info h2 {
+        font-size: 1.4rem;
+    }
+
+    .avatar-info p {
+        font-size: 0.9rem;
+    }
+
+    .profile-card .card-header h4 {
+        font-size: 1.2rem;
+    }
+
+    .form-section h5 {
+        font-size: 1rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .stat-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+
+    .stat-value {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-avatar {
+        width: 70px;
+        height: 70px;
+        font-size: 1.8rem;
+    }
+
+    .avatar-info h2 {
+        font-size: 1.2rem;
+    }
+
+    .profile-card .card-header {
+        padding: 15px;
+    }
+
+    .profile-card .card-body {
+        padding: 15px;
+    }
+
+    .form-control,
+    .form-select {
+        padding: 10px 15px;
+        font-size: 0.95rem;
+    }
+
+    .stat-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+
+    .stat-value {
+        font-size: 1.2rem;
+    }
+}
+
+/* ==========================================
+   ANIMATIONS
+   ========================================== */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.btn-primary:hover i {
+    animation: pulse 1s infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.stat-icon:hover i {
+    animation: rotate 0.6s ease;
+}

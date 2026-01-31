@@ -1,0 +1,710 @@
+/**
+ * Agent My Couriers Page Styles
+ * Professional glassmorphism design with Blue (#007BFF) theme
+ * Color Palette: Blue #007BFF, Black #0E0E0E, White #FFFFFF, Gray #B0B0B0
+ */
+
+/* ==================== Page Layout ==================== */
+.my-couriers-page {
+    min-height: 100vh;
+    padding: 2rem 1rem;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+/* ==================== Page Header ==================== */
+.page-header {
+    background: #0E0E0E;
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.header-left h1 {
+    color: #FFFFFF;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.header-left h1 i {
+    color: #007BFF;
+}
+
+.header-left p {
+    color: #B0B0B0;
+    font-size: 1rem;
+}
+
+.header-right {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.employee-badge {
+    background: linear-gradient(135deg, #007BFF, #0056b3);
+    color: #FFFFFF;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* ==================== Statistics Cards ==================== */
+.stats-cards {
+    margin-bottom: 2rem;
+}
+
+.stat-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 35px rgba(0, 123, 255, 0.2);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: #FFFFFF;
+    transition: all 0.3s ease;
+}
+
+.stat-icon.total {
+    background: linear-gradient(135deg, #007BFF, #0056b3);
+}
+
+.stat-icon.active {
+    background: linear-gradient(135deg, #17a2b8, #138496);
+}
+
+.stat-icon.completed {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+}
+
+.stat-icon.pending {
+    background: linear-gradient(135deg, #ffc107, #d39e00);
+}
+
+.stat-card:hover .stat-icon {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.stat-details {
+    flex: 1;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 0.25rem;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 0;
+    font-weight: 500;
+}
+
+/* ==================== Couriers Container ==================== */
+.couriers-container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* ==================== Couriers Header ==================== */
+.couriers-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.filters-section {
+    display: flex;
+    gap: 1rem;
+    flex: 1;
+    flex-wrap: wrap;
+}
+
+.search-box {
+    position: relative;
+    flex: 1;
+    min-width: 250px;
+}
+
+.search-box i {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+.search-box input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 2.5rem;
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1);
+}
+
+.filter-dropdown {
+    min-width: 180px;
+}
+
+.filter-dropdown .form-select {
+    padding: 0.75rem 1rem;
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.filter-dropdown .form-select:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1);
+}
+
+.actions-section {
+    display: flex;
+    gap: 0.75rem;
+}
+
+#refreshBtn {
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+#refreshBtn:hover {
+    transform: rotate(180deg);
+}
+
+#exportBtn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #007BFF, #0056b3);
+    border: none;
+    color: #FFFFFF;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#exportBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+/* ==================== Couriers Table ==================== */
+.table-responsive {
+    margin-top: 1.5rem;
+}
+
+#couriersTable {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+#couriersTable thead {
+    background: linear-gradient(135deg, #0E0E0E, #2c2c2c);
+}
+
+#couriersTable thead th {
+    color: #131212;
+    font-weight: 600;
+    padding: 1rem;
+    text-align: left;
+    border: none;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+#couriersTable thead th:first-child {
+    border-top-left-radius: 10px;
+}
+
+#couriersTable thead th:last-child {
+    border-top-right-radius: 10px;
+}
+
+#couriersTable tbody tr {
+    transition: all 0.3s ease;
+    background: #FFFFFF;
+}
+
+#couriersTable tbody tr:hover {
+    background: rgba(0, 123, 255, 0.05);
+    transform: scale(1.01);
+}
+
+#couriersTable tbody td {
+    padding: 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #E0E0E0;
+    font-size: 0.9rem;
+}
+
+/* ==================== Table Elements ==================== */
+.tracking-number {
+    color: #007BFF;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.tracking-number:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.tracking-number i {
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    margin-left: 0.25rem;
+}
+
+.tracking-number:hover i {
+    opacity: 1;
+}
+
+.user-info strong {
+    display: block;
+    color: #0E0E0E;
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+}
+
+.user-info small {
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+.route-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.city-badge {
+    padding: 0.35rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.city-badge.from {
+    background: rgba(0, 123, 255, 0.1);
+    color: #007BFF;
+}
+
+.city-badge.to {
+    background: rgba(40, 167, 69, 0.1);
+    color: #28a745;
+}
+
+.route-info i {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+/* ==================== Action Buttons ==================== */
+.action-buttons {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.action-buttons .btn {
+    padding: 0.5rem 0.75rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.action-buttons .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.action-buttons .btn-primary {
+    background: #007BFF;
+}
+
+.action-buttons .btn-success {
+    background: #28a745;
+}
+
+.action-buttons .btn-info {
+    background: #17a2b8;
+}
+
+.action-buttons .btn-warning {
+    background: #ffc107;
+    color: #0E0E0E;
+}
+
+/* ==================== Status Badges ==================== */
+.badge {
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge.bg-warning {
+    background: #ffc107 !important;
+    color: #0E0E0E !important;
+}
+
+.badge.bg-info {
+    background: #17a2b8 !important;
+}
+
+.badge.bg-primary {
+    background: #007BFF !important;
+}
+
+.badge.bg-success {
+    background: #28a745 !important;
+}
+
+.badge.bg-danger {
+    background: #dc3545 !important;
+}
+
+.badge.bg-secondary {
+    background: #6c757d !important;
+}
+
+/* ==================== Empty State ==================== */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.empty-state i {
+    color: #B0B0B0;
+    margin-bottom: 1rem;
+}
+
+.empty-state h4 {
+    color: #0E0E0E;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.empty-state p {
+    color: #6c757d;
+    font-size: 0.95rem;
+}
+
+/* ==================== Modal Styles ==================== */
+.modal-content {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+    background: linear-gradient(135deg, #0E0E0E, #2c2c2c);
+    color: #FFFFFF;
+    border-radius: 15px 15px 0 0;
+    padding: 1.5rem;
+    border-bottom: none;
+}
+
+.modal-title {
+    color: #fff;
+    font-weight: 600;
+    font-size: 1.25rem;
+}
+
+.modal-title i {
+    color: #007BFF;
+}
+
+.modal-body {
+    padding: 2rem;
+}
+
+.modal-body .form-label {
+    font-weight: 600;
+    color: #0E0E0E;
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.modal-body .form-control,
+.modal-body .form-select {
+    border: 2px solid #E0E0E0;
+    border-radius: 10px;
+    padding: 0.75rem;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+}
+
+.modal-body .form-control:focus,
+.modal-body .form-select:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1);
+}
+
+.modal-footer {
+    padding: 1.5rem;
+    border-top: 1px solid #E0E0E0;
+}
+
+.modal-footer .btn {
+    padding: 0.75rem 1.5rem;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.modal-footer .btn-primary {
+    background: linear-gradient(135deg, #007BFF, #0056b3);
+    border: none;
+}
+
+.modal-footer .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 123, 255, 0.4);
+}
+
+/* ==================== DataTables Custom Styles ==================== */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    padding: 0.5rem 1rem;
+    margin: 0 0.25rem;
+    border-radius: 8px;
+    border: 1px solid #E0E0E0;
+    background: #FFFFFF;
+    color: #0E0E0E !important;
+    transition: all 0.3s ease;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #007BFF !important;
+    color: #FFFFFF !important;
+    border-color: #007BFF !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.current {
+    background: linear-gradient(135deg, #007BFF, #0056b3) !important;
+    color: #FFFFFF !important;
+    border-color: #007BFF !important;
+}
+
+.dataTables_wrapper .dataTables_info {
+    color: #6c757d;
+    font-size: 0.9rem;
+    padding: 1rem 0;
+}
+
+.dataTables_wrapper .dataTables_length select {
+    border: 2px solid #E0E0E0;
+    border-radius: 8px;
+    padding: 0.5rem;
+    margin: 0 0.5rem;
+}
+
+/* ==================== Responsive Design ==================== */
+@media (max-width: 768px) {
+    .my-couriers-page {
+        padding: 1rem 0.5rem;
+    }
+
+    .page-header {
+        padding: 1.5rem;
+    }
+
+    .header-content {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header-left h1 {
+        font-size: 1.5rem;
+    }
+
+    .header-right {
+        width: 100%;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .header-right .btn,
+    .employee-badge {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .stat-card {
+        padding: 1rem;
+        gap: 1rem;
+    }
+
+    .stat-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 1.5rem;
+    }
+
+    .stat-number {
+        font-size: 1.5rem;
+    }
+
+    .couriers-container {
+        padding: 1rem;
+    }
+
+    .couriers-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filters-section {
+        flex-direction: column;
+    }
+
+    .search-box,
+    .filter-dropdown {
+        width: 100%;
+        min-width: auto;
+    }
+
+    .actions-section {
+        width: 100%;
+    }
+
+    .actions-section button {
+        flex: 1;
+    }
+
+    #couriersTable {
+        font-size: 0.85rem;
+    }
+
+    #couriersTable thead th,
+    #couriersTable tbody td {
+        padding: 0.75rem 0.5rem;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        gap: 0.25rem;
+    }
+
+    .action-buttons .btn {
+        width: 100%;
+        padding: 0.5rem;
+    }
+}
+
+/* ==================== Animations ==================== */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-card {
+    animation: fadeInUp 0.6s ease forwards;
+    opacity: 0;
+}
+
+.stat-card:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.stat-card:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.stat-card:nth-child(3) {
+    animation-delay: 0.2s;
+}
+
+.stat-card:nth-child(4) {
+    animation-delay: 0.3s;
+}
+
+/* ==================== Print Styles ==================== */
+@media print {
+    .page-header,
+    .couriers-header,
+    .action-buttons,
+    .modal {
+        display: none !important;
+    }
+
+    .my-couriers-page {
+        background: white;
+    }
+
+    .couriers-container {
+        box-shadow: none;
+        border: 1px solid #000;
+    }
+}

@@ -1,0 +1,310 @@
+/*
+ * Glassmorphism Styles - Courier Management System
+ * Modern glass-like effects with backdrop blur
+ */
+
+/* ============================================
+   GLASS CARD STYLES
+   ============================================ */
+.glass-card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(0, 123, 255, 0.15);
+}
+
+.glass-card-dark {
+    background: rgba(14, 14, 14, 0.85);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    padding: 2rem;
+    color: #ffffff;
+}
+
+/* ============================================
+   GLASS INPUT STYLES
+   ============================================ */
+.glass-input {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 2px solid rgba(0, 123, 255, 0.2);
+    border-radius: 12px;
+    padding: 14px 18px;
+    width: 100%;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    color: #212529;
+}
+
+.glass-input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 1);
+    border-color: #007BFF;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1),
+                0 4px 12px rgba(0, 123, 255, 0.2);
+}
+
+.glass-input::placeholder {
+    color: rgba(108, 117, 125, 0.7);
+}
+
+/* ============================================
+   GLASS BUTTON STYLES
+   ============================================ */
+.glass-btn {
+    background: rgba(0, 123, 255, 0.9);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 14px 32px;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.glass-btn:hover {
+    background: rgba(0, 86, 210, 0.95);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.4);
+}
+
+.glass-btn-outline {
+    background: transparent;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 2px solid rgba(0, 123, 255, 0.8);
+    border-radius: 12px;
+    padding: 12px 30px;
+    color: #007BFF;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.glass-btn-outline:hover {
+    background: rgba(0, 123, 255, 0.1);
+    border-color: #007BFF;
+    transform: translateY(-2px);
+}
+
+/* ============================================
+   GLASS CONTAINER
+   ============================================ */
+.glass-container {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    padding: 3rem;
+    max-width: 500px;
+    width: 100%;
+}
+
+/* ============================================
+   GLASS NAVBAR (for future use)
+   ============================================ */
+.glass-navbar {
+    background: rgba(14, 14, 14, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   GLASS BADGE
+   ============================================ */
+.glass-badge {
+    background: rgba(0, 123, 255, 0.9);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    padding: 6px 16px;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.glass-badge-success {
+    background: rgba(40, 167, 69, 0.9);
+}
+
+.glass-badge-danger {
+    background: rgba(220, 53, 69, 0.9);
+}
+
+.glass-badge-warning {
+    background: rgba(255, 193, 7, 0.9);
+    color: #212529;
+}
+
+/* ============================================
+   GLASS MODAL OVERLAY
+   ============================================ */
+.glass-overlay {
+    background: rgba(14, 14, 14, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* ============================================
+   GLASS TABLE
+   ============================================ */
+.glass-table {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.glass-table th {
+    background: rgba(0, 123, 255, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+/* ============================================
+   FROSTED GLASS EFFECT
+   ============================================ */
+.frosted-glass {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+/* ============================================
+   GLASS DROPDOWN
+   ============================================ */
+.glass-dropdown {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 123, 255, 0.2);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+    padding: 0.5rem 0;
+}
+
+.glass-dropdown-item {
+    padding: 12px 20px;
+    color: #212529;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.glass-dropdown-item:hover {
+    background: rgba(0, 123, 255, 0.1);
+    color: #007BFF;
+}
+
+/* ============================================
+   GLASS SIDEBAR (for future use)
+   ============================================ */
+.glass-sidebar {
+    background: rgba(14, 14, 14, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 4px 0 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   GLOW EFFECTS
+   ============================================ */
+.blue-glow {
+    box-shadow: 0 0 20px rgba(0, 123, 255, 0.4),
+                0 0 40px rgba(0, 123, 255, 0.2);
+}
+
+.blue-glow-hover:hover {
+    box-shadow: 0 0 25px rgba(0, 123, 255, 0.5),
+                0 0 50px rgba(0, 123, 255, 0.3);
+}
+
+/* ============================================
+   GLASS TEXT
+   ============================================ */
+.glass-text-bg {
+    background: linear-gradient(135deg, 
+                rgba(255, 255, 255, 0.1), 
+                rgba(255, 255, 255, 0.05));
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: inline-block;
+}
+
+/* ============================================
+   RESPONSIVE ADJUSTMENTS
+   ============================================ */
+@media (max-width: 768px) {
+    .glass-card,
+    .glass-container {
+        padding: 1.5rem;
+        border-radius: 12px;
+    }
+    
+    .glass-input {
+        padding: 12px 16px;
+    }
+    
+    .glass-btn {
+        padding: 12px 24px;
+    }
+}
+
+@media (max-width: 576px) {
+    .glass-card,
+    .glass-container {
+        padding: 1rem;
+    }
+    
+    .glass-input {
+        font-size: 0.95rem;
+    }
+}
+
+/* ============================================
+   ACCESSIBILITY
+   ============================================ */
+.glass-input:focus,
+.glass-btn:focus {
+    outline: 2px solid #007BFF;
+    outline-offset: 2px;
+}
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+    .glass-card,
+    .glass-btn,
+    .glass-input,
+    .glass-btn-outline {
+        transition: none;
+    }
+}

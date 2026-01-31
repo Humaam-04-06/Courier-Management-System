@@ -1,0 +1,664 @@
+/**
+ * Customer Invoice CSS
+ * Professional invoice styling with glassmorphism and print support
+ * Color Theme: Blue #007BFF, Black #0E0E0E, White #FFFFFF, Gray #B0B0B0
+ */
+
+/* ============================================
+   Invoice Wrapper & Container
+   ============================================ */
+.invoice-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0E0E0E 0%, #1a1a1a 100%);
+    padding: 100px 0 50px;
+}
+
+/* ============================================
+   Page Header
+   ============================================ */
+.page-header {
+    margin-bottom: 30px;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+    text-shadow: 0 2px 10px rgba(0, 123, 255, 0.3);
+}
+
+.page-subtitle {
+    font-size: 1.1rem;
+    color: #B0B0B0;
+    margin: 0;
+}
+
+.action-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.action-buttons .btn {
+    padding: 10px 20px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.action-buttons .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+/* ============================================
+   Invoice Card
+   ============================================ */
+.invoice-card {
+    background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* ============================================
+   Invoice Header
+   ============================================ */
+.invoice-header {
+    margin-bottom: 30px;
+}
+
+.company-info {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.company-logo {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.1), rgba(30, 144, 255, 0.05));
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #007BFF;
+}
+
+.company-name {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin: 0;
+}
+
+.company-tagline {
+    font-size: 0.95rem;
+    color: #6c757d;
+    margin: 5px 0 0;
+}
+
+.invoice-meta {
+    text-align: right;
+}
+
+.invoice-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #007BFF;
+    margin: 0 0 10px;
+    letter-spacing: 2px;
+}
+
+.invoice-number {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #0E0E0E;
+    margin: 5px 0;
+}
+
+.invoice-date {
+    font-size: 1rem;
+    color: #6c757d;
+    margin: 5px 0;
+}
+
+.payment-badge {
+    display: inline-block;
+    padding: 8px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+/* ============================================
+   Dividers
+   ============================================ */
+.invoice-divider {
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #007BFF, transparent);
+    margin: 30px 0;
+    opacity: 0.3;
+}
+
+/* ============================================
+   Invoice Parties (Bill From / Bill To)
+   ============================================ */
+.invoice-parties {
+    margin-bottom: 30px;
+}
+
+.party-info {
+    padding: 20px;
+    background: rgba(0, 123, 255, 0.05);
+    border-radius: 12px;
+    border-left: 4px solid #007BFF;
+}
+
+.party-label {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #007BFF;
+    margin-bottom: 15px;
+}
+
+.party-name {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 10px;
+}
+
+.party-detail {
+    font-size: 0.95rem;
+    color: #495057;
+    margin-bottom: 5px;
+}
+
+.party-detail i {
+    color: #007BFF;
+    width: 20px;
+}
+
+/* ============================================
+   Section Titles
+   ============================================ */
+.section-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #007BFF;
+}
+
+.section-title i {
+    color: #007BFF;
+}
+
+/* ============================================
+   Shipment Details
+   ============================================ */
+.shipment-details {
+    margin-bottom: 30px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: rgba(0, 123, 255, 0.03);
+    border-radius: 8px;
+}
+
+.detail-label {
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+.detail-value {
+    font-weight: 500;
+    color: #0E0E0E;
+    font-size: 1rem;
+}
+
+.tracking-number {
+    color: #007BFF;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tracking-number:hover {
+    color: #0056b3;
+}
+
+.copy-icon {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.tracking-number:hover .copy-icon {
+    opacity: 1;
+}
+
+/* Status Badges */
+.badge-status-pending { background: #ffc107; color: #000; }
+.badge-status-picked_up { background: #17a2b8; color: #fff; }
+.badge-status-in_transit { background: #007BFF; color: #fff; }
+.badge-status-out_for_delivery { background: #28a745; color: #fff; }
+.badge-status-delivered { background: #28a745; color: #fff; }
+.badge-status-cancelled { background: #dc3545; color: #fff; }
+.badge-status-returned { background: #6c757d; color: #fff; }
+
+/* ============================================
+   Receiver Information
+   ============================================ */
+.receiver-info {
+    margin-bottom: 30px;
+}
+
+.receiver-card {
+    padding: 20px;
+    background: linear-gradient(135deg, rgba(0, 123, 255, 0.05), rgba(30, 144, 255, 0.02));
+    border-radius: 12px;
+    border: 1px solid rgba(0, 123, 255, 0.2);
+}
+
+.receiver-name {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0E0E0E;
+    margin-bottom: 10px;
+}
+
+.receiver-detail {
+    font-size: 0.95rem;
+    color: #495057;
+    margin-bottom: 8px;
+}
+
+.receiver-detail i {
+    color: #007BFF;
+    width: 20px;
+}
+
+/* ============================================
+   Charges Table
+   ============================================ */
+.charges-section {
+    margin-bottom: 30px;
+}
+
+.charges-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-top: 20px;
+    background: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.charges-table thead {
+    background: linear-gradient(135deg, #007BFF, #0056b3);
+}
+
+.charges-table thead th {
+    padding: 15px;
+    font-weight: 600;
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.charges-table tbody tr {
+    border-bottom: 1px solid rgba(0, 123, 255, 0.1);
+    transition: background 0.3s ease;
+}
+
+.charges-table tbody tr:hover {
+    background: rgba(0, 123, 255, 0.03);
+}
+
+.charges-table tbody td {
+    padding: 15px;
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+.charges-table tbody td strong {
+    color: #0E0E0E;
+}
+
+.charges-table tbody td small {
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+.charges-table tfoot {
+    background: rgba(0, 123, 255, 0.05);
+    font-weight: 600;
+}
+
+.charges-table tfoot td {
+    padding: 15px;
+    font-size: 1rem;
+    color: #0E0E0E;
+}
+
+.subtotal-row {
+    border-top: 2px solid rgba(0, 123, 255, 0.2);
+}
+
+.total-row {
+    border-top: 3px solid #007BFF;
+    background: rgba(0, 123, 255, 0.1) !important;
+}
+
+.total-row h5 {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #007BFF;
+}
+
+/* ============================================
+   Payment Information
+   ============================================ */
+.payment-info {
+    margin-bottom: 30px;
+}
+
+.payment-details {
+    background: rgba(0, 123, 255, 0.03);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.payment-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(0, 123, 255, 0.1);
+}
+
+.payment-item:last-child {
+    border-bottom: none;
+}
+
+.payment-label {
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+.payment-value {
+    font-weight: 600;
+    color: #0E0E0E;
+    font-size: 1rem;
+}
+
+/* ============================================
+   Notes Box
+   ============================================ */
+.notes-box {
+    background: #fff8dc;
+    border: 2px dashed #f0ad4e;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.notes-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.notes-list li {
+    padding: 8px 0;
+    color: #856404;
+    font-size: 0.9rem;
+}
+
+.notes-list li:before {
+    content: "⚠ ";
+    color: #f0ad4e;
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+/* ============================================
+   Invoice Footer
+   ============================================ */
+.invoice-footer {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 2px solid rgba(0, 123, 255, 0.2);
+    text-align: center;
+}
+
+.footer-text {
+    font-size: 0.95rem;
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+.footer-text i {
+    color: #28a745;
+}
+
+.footer-copyright {
+    font-size: 0.85rem;
+    color: #B0B0B0;
+    margin: 0;
+}
+
+/* ============================================
+   Badge Styles
+   ============================================ */
+.badge-success {
+    background: linear-gradient(135deg, #28a745, #20c997);
+    color: #FFFFFF;
+}
+
+.badge-warning {
+    background: linear-gradient(135deg, #ffc107, #ff9800);
+    color: #000000;
+}
+
+.badge-danger {
+    background: linear-gradient(135deg, #dc3545, #c82333);
+    color: #FFFFFF;
+}
+
+.badge-secondary {
+    background: linear-gradient(135deg, #6c757d, #5a6268);
+    color: #FFFFFF;
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+@media print {
+    body {
+        background: #FFFFFF !important;
+    }
+    
+    .invoice-wrapper {
+        background: #FFFFFF !important;
+        padding: 0 !important;
+    }
+    
+    .page-header,
+    .action-buttons,
+    .navbar,
+    .footer,
+    button {
+        display: none !important;
+    }
+    
+    .invoice-card {
+        box-shadow: none !important;
+        border: 1px solid #dee2e6 !important;
+        page-break-inside: avoid;
+    }
+    
+    .charges-table {
+        page-break-inside: avoid;
+    }
+    
+    .invoice-divider {
+        opacity: 0.5;
+    }
+}
+
+/* ============================================
+   Responsive Design
+   ============================================ */
+@media (max-width: 768px) {
+    .invoice-wrapper {
+        padding: 80px 0 30px;
+    }
+    
+    .invoice-card {
+        padding: 20px;
+        border-radius: 12px;
+    }
+    
+    .page-title {
+        font-size: 1.8rem;
+    }
+    
+    .page-subtitle {
+        font-size: 0.95rem;
+    }
+    
+    .action-buttons {
+        width: 100%;
+    }
+    
+    .action-buttons .btn {
+        flex: 1;
+        font-size: 0.85rem;
+        padding: 8px 12px;
+    }
+    
+    .company-info {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    
+    .company-logo {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .company-name {
+        font-size: 1.5rem;
+    }
+    
+    .invoice-meta {
+        text-align: center;
+        margin-top: 20px;
+    }
+    
+    .invoice-title {
+        font-size: 1.8rem;
+    }
+    
+    .invoice-number {
+        font-size: 1.1rem;
+    }
+    
+    .party-info {
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .party-name {
+        font-size: 1.1rem;
+    }
+    
+    .party-detail {
+        font-size: 0.85rem;
+    }
+    
+    .detail-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+    
+    .charges-table {
+        font-size: 0.85rem;
+    }
+    
+    .charges-table thead th,
+    .charges-table tbody td,
+    .charges-table tfoot td {
+        padding: 10px 8px;
+    }
+    
+    .charges-table tbody td small {
+        font-size: 0.75rem;
+    }
+    
+    .total-row h5 {
+        font-size: 1.1rem;
+    }
+    
+    .payment-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.invoice-card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* ============================================
+   Utilities
+   ============================================ */
+.text-primary {
+    color: #007BFF !important;
+}
+
+.text-success {
+    color: #28a745 !important;
+}
+
+.text-danger {
+    color: #dc3545 !important;
+}
+
+.text-muted {
+    color: #6c757d !important;
+}

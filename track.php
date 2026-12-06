@@ -235,7 +235,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['tracking_number'])) {
                                     <i class="fas fa-box-open"></i>
                                     <div>
                                         <label>Type</label>
-                                        <p><?php echo ucfirst($courier['package_type']); ?></p>
+                                        <p><?php echo ucfirst(htmlspecialchars($courier['package_type'])); ?></p>
                                     </div>
                                 </div>
                                 <div class="detail-item">

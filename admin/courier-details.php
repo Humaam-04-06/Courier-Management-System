@@ -283,7 +283,7 @@ $tracking_history = $stmt->fetchAll(PDO::FETCH_ASSOC);
                                     <i class="fas fa-box"></i>
                                     <div>
                                         <label>Type</label>
-                                        <p><?php echo ucfirst($courier['package_type']); ?></p>
+                                        <p><?php echo ucfirst(htmlspecialchars($courier['package_type'])); ?></p>
                                     </div>
                                 </div>
                             </div>
@@ -423,7 +423,7 @@ $tracking_history = $stmt->fetchAll(PDO::FETCH_ASSOC);
                         <button class="btn btn-success w-100 mb-2" onclick="downloadInvoice()">
                             <i class="fas fa-file-pdf"></i> Download Invoice
                         </button>
-                        <a href="mailto:<?php echo $courier['receiver_email']; ?>" class="btn btn-secondary w-100">
+                        <a href="mailto:<?php echo htmlspecialchars($courier['receiver_email']); ?>" class="btn btn-secondary w-100">
                             <i class="fas fa-envelope"></i> Email Customer
                         </a>
                     </div>
